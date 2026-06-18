@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /images/raw/
+
+Sitemap: https://www.tzxlsy.com/sitemap.xml

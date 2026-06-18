@@ -1,0 +1,14 @@
+# WorkBuddy project data
+.workbuddy/
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Unused PPTX raw images (only images/products/ is used by the site)
+images/slide*.jpg
+
+# Temp files
+*.tmp
+*.log
